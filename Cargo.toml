@@ -20,7 +20,7 @@ keywords = ["mcp", "mcp-protocol", "stdio", "json-rpc", "server"]
 categories = ["development-tools", "network-programming"]
 
 [dependencies]
-blazingly-json = "0.1.0"
+blazingly-json = { version = "0.2.1", git = "https://github.com/sergii-ziborov/blazingly-json.git", rev = "165c6ac53c5381f29edf4a5368f652a7896a9eb6" }
 mcport-macros = { path = "mcport-macros", version = "0.6.0", optional = true }
 serde = { version = "1.0.229", features = ["derive"] }
 
